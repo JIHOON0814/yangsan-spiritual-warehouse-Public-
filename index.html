@@ -1793,7 +1793,6 @@ html[data-readfont="serif"] .article{font-family:var(--serif); line-height:1.98;
         (it.truncated ? '<div class="trunc-note"><span aria-hidden="true">※</span><div><b>시안 발췌 수록</b> — 원문 ' + fmt(it.len) + '자 중 앞 ' + fmt(it.shown) + '자를 담았습니다. 실제 서비스에서는 전문이 표시됩니다.</div></div>' : '') +
         '<div class="protected article" id="articleBody" data-protected="true">' + mdToHtml(it.text) + '</div>' +
         '<div class="read-foot">' +
-        '<div class="copy-line"><span class="ic" aria-hidden="true">◈</span><span>이 원고의 저작권은 정지훈 목사에게 있습니다. 무단 복제 · 배포를 금합니다.<br>드래그 · 우클릭 · 복사 · 저장이 제한되어 있으며, 화면 캡처는 웹 기술상 완전 차단이 불가합니다.</span></div>' +
         '<span class="badge lock">' + esc(it.area) + '</span>' +
         '</div>' +
         '</article>';
