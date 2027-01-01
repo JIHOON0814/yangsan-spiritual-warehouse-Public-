@@ -1727,9 +1727,6 @@ html[data-readfont="serif"] .article{font-family:var(--serif); line-height:1.98;
       '<li><span class="no">3</span><span><b>회원별 열람 권한은 관리자가 결정합니다.</b> — <b>설교 · 소그룹 인도자 교안</b> 2개 영역을 회원마다 관리자가 켜고 끕니다. (기본: 교인 · 타교인 → 설교만, 목회자 → 설교 + 소그룹 인도자 교안)</span></li>',
       '<li><span class="no">4</span><span><b>자료 보호 서약</b> — 회원 신청 시 <b>자료 저작권 및 무단 도용 금지 서약</b>에 동의해야 합니다. 드래그 · 우클릭 · 복사 · 저장도 제한되어 있습니다.</span></li>'
     ];
-    if (isAdmin) {
-      noticeItems.push('<li><span class="no">5</span><span><b>예화 아카이브 (관리자 전용)</b> — ' + esc(ADMIN_NOTE) + ' 상단 메뉴 「예화 아카이브 (' + fmt(c.illustrations) + '편)」에서만 열립니다.</span></li>');
-    }
     html += '<section class="section tight"><div class="wrap"><div class="notice">' +
       '<div><h3>이용 안내</h3><ul>' +
       noticeItems.join('') +
